@@ -109,15 +109,15 @@
 
 <div>
 
-**Intelligentes KI-System fuer Echtzeit-OCR-Erkennung und Uebersetzung von Videospielen, Emulatoren und Visual Novels.**
+**Intelligentes KI-System für Echtzeit-OCR-Erkennung und Übersetzung von Videospielen, Emulatoren und Visual Novels.**
 
 - Echtzeit-Texterkennung von Dialogboxen und Untertiteln in Spielen, Emulatoren und Visual Novels via Tesseract OCR und Windows Media OCR Engine.
-- Anpassbares transparentes Click-through-Overlay ueber dem Spielfenster ohne Unterbrechung des Gameplays.
-- Vollstaendig offline-faehige KI-Uebersetzung ueber lokale LLMs mit Ollama und Llama.cpp sowie Support fuer LibreTranslate, DeepL und Google Translate.
+- Anpassbares transparentes Click-through-Overlay über dem Spielfenster ohne Unterbrechung des Gameplays.
+- Vollständig offline-faehige KI-Übersetzung über lokale LLMs mit Ollama und Llama.cpp sowie Support für LibreTranslate, DeepL und Google Translate.
 - Integrierte Spielebibliothek mit Steam-Erkennung, Dashboard, Ressourcen-Patcher und Community-Bereich.
-- Schnelles Caching mit Moka, lokale SQLite-Datenbank und sichere Verschluesselung per Argon2 und AES-256.
+- Schnelles Caching mit Moka, lokale SQLite-Datenbank und sichere Verschlüsselung per Argon2 und AES-256.
 
-Laden Sie Setup.exe oder Portable.zip aus den Releases herunter, starten Sie die App und waehlen Sie Erfassungsbereich sowie Uebersetzungs-Engine aus.
+Laden Sie Setup.exe oder Portable.zip aus den Releases herunter, starten Sie die App und wählen Sie Erfassungsbereich sowie Uebersetzungs-Engine aus.
 
 </div>
 
